@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Editar</title>
+</head>
+<body>
+
+<h1>Editar Pessoa</h1>
+
+<form action="/atualizar/{{ pessoa.id }}" method="post">
+    <input name="nome" value="{{ pessoa.nome }}">
+    <input name="sobrenome" value="{{ pessoa.sobrenome }}">
+    <input name="idade" value="{{ pessoa.idade }}">
+    <button type="submit">Salvar</button>
+</form>
+
+<a href="/">Voltar</a>
+
+</body>
+</html>
